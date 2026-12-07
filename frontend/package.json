@@ -1,0 +1,1 @@
+{"name":"payguard-ui","private":true,"version":"0.1.0","type":"module","scripts":{"dev":"vite","build":"tsc --noEmit && vite build"},"dependencies":{"react":"19.1.0","react-dom":"19.1.0","axios":"1.9.0","recharts":"2.15.3"},"devDependencies":{"vite":"6.3.5","typescript":"5.8.3","@types/react":"19.1.2","@types/react-dom":"19.1.2"}}

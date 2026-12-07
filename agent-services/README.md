@@ -1,0 +1,2 @@
+# AgentCore status
+Not deployed or implemented as an AgentCore runtime. The local support endpoint retrieves policy text only; transaction lookup and support ticket creation are authenticated UI/API operations. A future AgentCore runtime should obtain a short-lived user identity, bind tools to that identity, and expose read-only payment lookup and policy search. Never expose a refund mutation as an autonomous tool. AgentCore identity, memory, gateway and observability require separate implementation and verification.

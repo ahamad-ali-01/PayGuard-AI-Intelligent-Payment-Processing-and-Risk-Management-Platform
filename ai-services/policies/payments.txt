@@ -1,0 +1,1 @@
+Payments start as INITIATED and must be authorized before capture. An initiated or authorized payment can be cancelled. Failed payments cannot be captured. View the payment history for the current status. Never enter real card details.

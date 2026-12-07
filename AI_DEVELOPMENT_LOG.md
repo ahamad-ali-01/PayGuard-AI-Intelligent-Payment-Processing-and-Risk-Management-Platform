@@ -1,0 +1,6 @@
+# AI-assisted development log
+Assistant actually used: ChatGPT. No Copilot, Claude or Kiro execution claimed.
+- Task: implement payment lifecycle and refund constraints. Prompt: uploaded PayGuard requirements. Suggestion: SQL unique constraints, row locks, pure Java rules. Review: separated domain rules from persistence, added idempotency conflict checks. Validation: JDK smoke tests passed; DB concurrency unverified.
+- Task: synthetic risk baseline. Suggestion: seeded features and probabilistic labels, stratified split, three baseline models. Review: fixed logistic baseline instead of selecting on holdout, class weighting, scores not calibrated. Validation: five pytest checks passed, metrics produced.
+- Task: support retrieval. Suggestion: return source text locally and optional Bedrock call. Review: no transaction access or mutation through assistant; Bedrock response not independently verified. Validation: retrieval and unknown question tests passed locally.
+Reproduce review using a coding assistant: ask it to inspect the refund transaction for races, propose a failing concurrent test, inspect the diff manually, execute tests/smoke.py on a running stack, and record actual findings before accepting changes.

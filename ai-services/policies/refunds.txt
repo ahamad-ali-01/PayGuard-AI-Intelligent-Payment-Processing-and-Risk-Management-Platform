@@ -1,0 +1,1 @@
+Refunds are available for captured simulated payments only. Partial refunds cannot exceed the remaining captured amount. Refunds are simulated and no money is transferred. Confirm a refund in the payment dashboard before submitting it.

@@ -1,0 +1,1 @@
+Use feature branches, concise conventional commits, pull requests and review. Run unit and integration tests before merging. Definition of done: code reviewed, tests pass, no secrets, docs updated. Backlog: full integration validation, cloud networking/IAM, AgentCore, SageMaker, Redis, event outbox, security scans, accessibility and performance baselines.
